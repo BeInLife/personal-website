@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the SwatchTrace Chrome extension handles page content, optional analytics, and purchases.">
+  <title>SwatchTrace Privacy Policy</title>
+  <link rel="canonical" href="https://about.eugenekorchagin.me/swatchtrace/privacy/">
+  <style>
+    :root {
+      color-scheme: dark;
+      background: #101113;
+      color: #e8e9ee;
+      font: 16px/1.65 system-ui, sans-serif;
+    }
+    body { margin: 0; }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: clamp(24px, 6vw, 72px) 24px;
+    }
+    header { padding-bottom: 24px; border-bottom: 1px solid #3a3b43; }
+    a { color: #adc8ff; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 20px 0 6px; }
+    h2 { font-size: 1.25rem; line-height: 1.3; margin: 30px 0 8px; }
+    p { margin: 0 0 12px; }
+    header p { color: #b6b8c5; margin: 0; }
+    .intro { margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="/">About Eugene Korchagin</a>
+      <h1>SwatchTrace Privacy Policy</h1>
+      <p>Effective <time datetime="2026-12-05">December 5, 2026</time></p>
+    </header>
+
+    <p class="intro">This policy explains how Eugene Korchagin handles data through the SwatchTrace Chrome extension.</p>
+
+    <section>
+      <h2>Page inspection</h2>
+      <p>When you open SwatchTrace on a page, it reads the page’s elements and computed CSS to show style properties, build a color map, and highlight similar shades. This processing takes place in Chrome on your device. Page URLs, page contents, element selectors, color values, and copied CSS stay on your device.</p>
+    </section>
+
+    <section>
+      <h2>Optional usage analytics</h2>
+      <p>Analytics are off by default. When you allow analytics, SwatchTrace sends feature interactions to Mixpanel’s EU endpoint over HTTPS. Events can record that you opened the panel, pinned an element, copied CSS, completed a scan or the walkthrough, used a highlight, opened checkout, or activated or restored a license. Each event includes its time, a random installation identifier, a unique event identifier, and whether it came from the demo or a regular page.</p>
+      <p>These events help us understand how the extension is used and where users stop during onboarding or upgrades. The analytics payload excludes page URLs, page contents, copied CSS, email addresses, payment details, and license keys. SwatchTrace disables IP-based location enrichment for these events. Analytics are for product usage measurement. <a href="https://mixpanel.com/legal/privacy-policy/">Mixpanel’s privacy policy</a></p>
+    </section>
+
+    <section>
+      <h2>Purchases and licenses</h2>
+      <p>Polar hosts checkout and the customer portal. Polar processes information you enter there, such as your email and payment details. When you enter a license key in SwatchTrace, the extension sends it to Polar over HTTPS with the product’s organization and benefit identifiers to validate access. Chrome stores the verified key locally so access can be restored and periodically rechecked. <a href="https://polar.sh/legal/privacy">Polar’s privacy policy</a></p>
+    </section>
+
+    <section>
+      <h2>Controls and retention</h2>
+      <p>Chrome stores your walkthrough progress and analytics preference locally. If you opt in to analytics, Chrome also stores the random installation identifier and a checkout timestamp used to distinguish an activation soon after checkout from a license restore. You can turn analytics off in SwatchTrace Settings to stop new events. The inspector, purchase, and license recovery remain available either way.</p>
+      <p>Mixpanel applies its event retention policy to usage events already sent. Uninstalling SwatchTrace removes its saved local preferences, installation identifier, and license key from that Chrome installation. You can recover a previously purchased license through Polar’s customer portal. <a href="https://docs.mixpanel.com/docs/privacy/gdpr-compliance#data-retention-policy">Mixpanel’s data retention policy</a></p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>For questions or requests to access, correct, or delete data, email <a href="mailto:evgprogger@gmail.com">evgprogger@gmail.com</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
